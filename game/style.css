@@ -1,0 +1,25 @@
+/* Ashen Banner — letterboxed 1280x720 stage, no external assets. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #10141f radial-gradient(1200px 700px at 50% 38%, #232c44 0%, #10141f 70%);
+  overflow: hidden;
+}
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
